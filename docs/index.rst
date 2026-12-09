@@ -58,42 +58,19 @@ Please feel free to fork this from
 https://github.com/NSLS-II-BMM/XAS_Workshops, write up your own
 content, and submit a pull request to have your content included. 
 
-To get started, first install `sphinx <http://www.sphinx-doc.org/>`__
-and the {book}theme `as explained here
-<https://sphinx-book-theme.readthedocs.io/en/latest/tutorials/get-started.html>`__
-
-Next install these Sphinx extensions:
-
-* ``sphinx-math-dollar`` to render equations and mathematical symbols
-
-..
-  * ``sphinxemoji`` to render cute emojis
-
-by doing this:
+To get started, install `pixi
+<https://pixi.prefix.dev/latest/installation/>`__. Once pixi is
+installed, build the documents by doing this:
 
 .. code-block:: bash
 
-   pip install sphinx-math-dollar
+   pixi build --locked docs
 
-..
-   pip install sphinxemoji
-   Alas, Github actions was unable to install this package.  Sigh...
-
-Download a fork of `the repository
-<https://github.com/NSLS-II-BMM/XAS_Workshops>`__ and edit away!
-You can check that your contributions build correctly by going to the
-``docs`` folder and running ``make html``.  Once your contributions
-contain all your wisdom and build correctly, go ahead and make a pull
-request.
 
 
 Automated workflow at GitHub
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Automated building of this sphinx document is accomplished using the
-very cool `Sphinx-docs-to-gh-pages action
-<https://github.com/uibcdf/action-sphinx-docs-to-gh-pages>`__
-developed by `the Computational Biology and Drug Design Research
-Unit -UIBCDF- at the Mexico City Children's Hospital Federico Gómez
-<https://www.uibcdf.org/>`__.
-
+Automated building of this sphinx document is accomplished using a
+pixi-based CI workflow contributed by `Kari Barry
+<https://www.bnl.gov/staff/kbarry>`__.
