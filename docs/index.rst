@@ -19,6 +19,8 @@ beamlines:
   Beamline for Materials Measurement, 6-BM
 + `ISS <https://www.bnl.gov/nsls2/beamlines/beamline.php?r=8-ID>`__:
   Inner-Shell Spectroscopy. 8-ID
++ `TES <https://www.bnl.gov/nsls2/beamlines/beamline.php?r=8-BM>`__:
+  Tender Energy Spectroscopy. 8-BM
 
 We are grateful for financial support from the `National Synchrotron
 Light Source II <https://www.bnl.gov/nsls2/>`__ and the `NSLS-II
@@ -37,6 +39,7 @@ wonderful folks in the NSLS-II `User Services Office
    March2024.rst
    March2025.rst
    March2026.rst
+   March2027.rst
 
 
 Acknowledgments
@@ -51,8 +54,19 @@ lovely `{book}theme
 from the `The Executable Book Project
 <https://ebp.jupyterbook.org/>`__.
 
+
+
+
+Automated workflow at GitHub
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Automated building of this sphinx document is accomplished using a
+pixi-based CI workflow contributed by `Kari Barry
+<https://www.bnl.gov/staff/kbarry>`__.
+
+
 Contributing to this effort
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------
 
 Please feel free to fork this from
 https://github.com/NSLS-II-BMM/XAS_Workshops, write up your own
@@ -66,11 +80,3 @@ installed, build the documents by doing this:
 
    pixi build --locked docs
 
-
-
-Automated workflow at GitHub
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Automated building of this sphinx document is accomplished using a
-pixi-based CI workflow contributed by `Kari Barry
-<https://www.bnl.gov/staff/kbarry>`__.

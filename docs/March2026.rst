@@ -1,9 +1,6 @@
 March 10-12, 2026
 =================
 
-|nbsp|
-
-
 
 
 X-ray absorption spectroscopy is a core technique of the DOE
