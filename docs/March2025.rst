@@ -5,11 +5,6 @@ March 11-13, 2025
 |nbsp|
 
 
-.. admonition:: TL;DR
-
-   Download all slide decks and other course materials:
-   :download:`March2025.zip <_static/March2025.zip>`
-
 
 X-ray absorption spectroscopy is a core technique of the DOE
 synchrotron user facilities and attracts diverse scientific
@@ -196,9 +191,6 @@ Zip file containing data from ISS:
 
 Links and Resources
 -------------------
-
-Here is a zip file with all of the downloads linked above:
-:download:`March2025.zip <_static/March2025.zip>`
 
 
 + `Tutorials at XrayAbsorption.org <https://xrayabsorption.org/tutorials/>`__
