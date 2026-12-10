@@ -2,14 +2,6 @@
 October 10-12, 2023
 ===================
 
-|nbsp|
-
-------
-
-Download all slide decks and other course materials:
-:download:`October2023.zip <_static/October2023.zip>`
-
-------
 
 X-ray absorption spectroscopy is a core technique of the DOE
 synchrotron user facilities and attracts diverse scientific
@@ -176,8 +168,6 @@ Zip file containing these data: :download:`BMM data.zip
 Links and Resources
 -------------------
 
-Here is a zip file with all of the downloads linked above:
-:download:`October2023.zip <_static/October2023.zip>`
 
 
 + `Tutorials at XrayAbsorption.org <https://xrayabsorption.org/tutorials/>`__

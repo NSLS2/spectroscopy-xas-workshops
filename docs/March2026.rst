@@ -4,11 +4,6 @@ March 10-12, 2026
 |nbsp|
 
 
-.. admonition:: TL;DR
-
-   Download all slide decks and other course materials:
-   :download:`March2026.zip <_static/March2026.zip>`
-
 
 
 X-ray absorption spectroscopy is a core technique of the DOE
@@ -225,8 +220,9 @@ Zip file containing data from ISS:
 Links and Resources
 -------------------
 
-Here is a zip file with all of the downloads linked above:
-:download:`March2026.zip <_static/March2026.zip>`
+..
+  Here is a zip file with all of the downloads linked above:
+  :download:`March2026.zip <_static/March2026.zip>`
 
 Some useful websites:
 
